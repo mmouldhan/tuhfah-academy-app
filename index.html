@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TUHFAH Academy Kids</title>
+
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      background:#f0fdfa;
+      margin:0;
+      padding:0;
+      color:#134e4a;
+    }
+
+    header{
+      background:white;
+      padding:30px;
+      text-align:center;
+      box-shadow:0 2px 10px rgba(0,0,0,0.08);
+    }
+
+    h1{
+      margin:0;
+      font-size:40px;
+      color:#0f766e;
+    }
+
+    .subtitle{
+      color:#666;
+      margin-top:10px;
+    }
+
+    .container{
+      max-width:900px;
+      margin:auto;
+      padding:30px;
+    }
+
+    .card{
+      background:white;
+      border-radius:20px;
+      padding:25px;
+      margin-bottom:20px;
+      box-shadow:0 2px 10px rgba(0,0,0,0.08);
+    }
+
+    .progress{
+      width:100%;
+      background:#ddd;
+      height:20px;
+      border-radius:20px;
+      overflow:hidden;
+    }
+
+    .progress-bar{
+      width:35%;
+      height:100%;
+      background:#14b8a6;
+    }
+
+    .button{
+      background:#0f766e;
+      color:white;
+      border:none;
+      padding:12px 20px;
+      border-radius:12px;
+      cursor:pointer;
+      margin-top:10px;
+    }
+
+    .status{
+      display:inline-block;
+      padding:6px 12px;
+      border-radius:999px;
+      font-size:12px;
+      font-weight:bold;
+    }
+
+    .green{
+      background:#dcfce7;
+      color:#166534;
+    }
+
+    .yellow{
+      background:#fef9c3;
+      color:#854d0e;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>TUHFAH Academy Kids</h1>
+  <p class="subtitle">
+    Tahfizh • Tahsin • Persiapan Al-Qur'an
+  </p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Data Santri</h2>
+    <p><b>Nama:</b> Ahmad Raffasya</p>
+    <p><b>Halaqah:</b> Al-Fatih</p>
+    <p><b>Ustadz:</b> Ustadz Muqtafan</p>
+  </div>
+
+  <div class="card">
+    <h2>Progress Hafalan</h2>
+    <div class="progress">
+      <div class="progress-bar"></div>
+    </div>
+
+    <p>Progress: 35%</p>
+  </div>
+
+  <div class="card">
+    <h2>Setoran Hafalan</h2>
+
+    <p>
+      An-Naba 1-20
+      <span class="status green">Lancar</span>
+    </p>
+
+    <p>
+      An-Naziat 1-15
+      <span class="status yellow">Murojaah</span>
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Pembayaran</h2>
+
+    <p><b>Paket:</b> 10x Pertemuan</p>
+    <p><b>Sisa:</b> 7x Pertemuan</p>
+
+    <button class="button">
+      Upload Bukti Transfer
+    </button>
+  </div>
+
+</div>
+
+</body>
+</html>
